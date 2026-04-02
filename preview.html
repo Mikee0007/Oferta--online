@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ofertar Online</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background: #000;
+color: white;
+margin:0;
+padding:0;
+text-align:center;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+padding:40px 20px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+h2{
+color:#00ff88;
+margin-top:30px;
+}
+
+.card{
+background:#111;
+padding:25px;
+border-radius:10px;
+margin-top:20px;
+}
+
+.pix{
+font-size:18px;
+background:#000;
+padding:15px;
+border-radius:5px;
+margin-top:15px;
+word-break: break-all;
+}
+
+button{
+background:#00ff88;
+border:none;
+padding:15px 25px;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+margin-top:15px;
+}
+
+button:hover{
+background:#00cc6a;
+}
+
+footer{
+margin-top:40px;
+opacity:0.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Quero Ofertar</h1>
+
+<p>Pela bondade de Deus, podemos ofertar e contribuir para a obra. 
+Sua oferta ajuda a expandir o Reino e alcançar mais vidas.</p>
+
+<div class="card">
+
+<h2>💳 Ofertar Online</h2>
+
+<p><strong>CNPJ:</strong><br>
+18.096.157/0001-28</p>
+
+<div class="pix">
+<strong>PIX:</strong><br>
+cctroficial@outlook.com
+</div>
+
+<button onclick="copiarPix()">Copiar PIX</button>
+
+</div>
+
+<footer>
+Obrigado pela sua contribuição 🙏
+</footer>
+
+</div>
+
+<script>
+function copiarPix(){
+navigator.clipboard.writeText("cctroficial@outlook.com");
+alert("PIX copiado!");
+}
+</script>
+
+</body>
+</html>
